@@ -26,7 +26,7 @@
   "role": "Backend & AI Engineer",
   "location": "Giza, Egypt",
   "education": "B.Eng. Computer Engineering, Cairo University (2025)",
-  "background": ["AI engineering intern","Software engineering intern" "technology consultant"],
+  "background": ["AI engineering intern","Software engineering intern" "Technology consultant"],
   "open_to": "software and AI engineering roles"
 }
 ```
@@ -95,7 +95,7 @@ receptions apart from deflections and duels.
 Pulls entropy, API-call and structure features from PE files and classifies them
 with an ensemble model. Part of a full ransomware attack and defense simulation.
 
-<sub>🎯 95.5% on the test set &nbsp;·&nbsp; 👤 Built the detection module</sub>
+<sub>🎯 93% on the test set &nbsp;·&nbsp; 👤 Built the detection module</sub>
 
 </td>
 <td width="50%" valign="top">

@@ -2,7 +2,7 @@
 
 <div align="center">
 
-
+<img src="banner.svg" width="100%" alt="Mostafa Mohie Aldein, Backend &amp; AI Engineer" />
 
 <a href="https://github.com/bigmohyy">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=900&color=00ADD8&center=true&vCenter=true&width=720&lines=Backend+engineer+building+scalable%2C+reliable+systems.;I+build+backends+that+don't+double-book+seats.;Backends+that+stay+correct+under+heavy+traffic.;I+build+AI+agents+that+plug+into+real+backends.;Agentic+AI+with+LangChain%2C+CrewAI+%26+MCP;Computer+Engineering+%40+Cairo+University+'25" alt="Typing intro" />
@@ -10,9 +10,10 @@
 
 <br/>
 
+<a href="https://bigmohyy.github.io"><img src="https://img.shields.io/badge/Portfolio-00ADD8?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
 <a href="https://www.linkedin.com/in/mostafamohyy"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="mailto:mostafamohiealdein@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-<a href="https://leetcode.com/u/mostafamohyy"><img src="https://img.shields.io/badge/LeetCode-210%2B_solved-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
+<a href="https://leetcode.com/u/mostafamohyy"><img src="https://img.shields.io/badge/LeetCode-200%2B_solved-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
 
 </div>
 
@@ -26,7 +27,9 @@
   "role": "Backend & AI Engineer",
   "location": "Giza, Egypt",
   "education": "B.Eng. Computer Engineering, Cairo University (2025)",
-  "background": ["AI engineering intern","Software engineering intern", "Technology consultant"],
+  "background": ["AI engineering intern", "Software engineering intern", "Technology consultant"],
+  "focus": "backend + AI built on top",
+  "website": "bigmohyy.github.io",
   "open_to": "software and AI engineering roles"
 }
 ```
@@ -43,10 +46,11 @@
 **Ticket-booking backend** &nbsp;·&nbsp; `Go` `PostgreSQL` `Redis` `Docker`
 
 A Ticketmaster-style system with an API server and a background worker. It uses
-row locking and seat holds that expire, so two users can never book the same seat.
-It also has argon2id auth, rate limiting, and falls back to PostgreSQL when Redis is down.
+row locking and seat holds that expire, so two users can never book the same seat,
+and falls back to PostgreSQL when Redis is down. Its security (argon2id hashing,
+CSRF checks, login lockouts) comes straight from my application-security consulting work.
 
-<sub>👤 Solo project &nbsp;·&nbsp; 🧪 930+ tests &nbsp;</sub>
+<sub>👤 Solo project &nbsp;·&nbsp; 🧪 930+ tests</sub>
 
 </td>
 <td width="50%" valign="top">
@@ -57,14 +61,14 @@ It also has argon2id auth, rate limiting, and falls back to PostgreSQL when Redi
 Multi-agent planner and stock analyzer, with RAG over investing books and market
 analyses, served to a React Native app.
 
-<sub>🏆 Digitopia: top ~20 of ~500 teams &nbsp;·&nbsp; 👤 Built the agents, RAG and API</sub>
+<sub>🏆 Digitopia: top 25 of ~500 teams &nbsp;·&nbsp; 👤 Built the agents, RAG and API</sub>
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-#### 𓂀 [Pharaoh QA](https://github.com/bigmohyy/chatbot_version_two)
+#### 𓂀 [Pharaoh QA](https://github.com/bigmohyy/pharaoh-qa)
 **Question answering over historical texts** &nbsp;·&nbsp; `PyTorch` `Transformers` `FAISS`
 
 Span-based NER that fuses DistilBERT, FastText and gazetteer features, BM25 + FAISS
@@ -82,7 +86,7 @@ Barça Innovation Hub × Metrica Sports challenge: for every frame of a LaLiga m
 which team has the ball. Uses distance, relative speed and the nearest opponent, and tells real
 receptions apart from deflections and duels.
 
-<sub>🏆 Scored above 70% in Phase 1</sub>
+<sub>🏆 Top 30% of teams in Phase 1</sub>
 
 </td>
 </tr>
@@ -118,7 +122,7 @@ Team-built Reddit replica working against a real backend API.
 | Project | What it is | Stack | My part |
 |---|---|---|---|
 | [Ehgez](https://github.com/AKhaled22/Consultation-Project/tree/development) | Ticket reservation website for Egyptian Premier League matches, with admin, manager, fan and guest roles | `Node.js` `Express` `MongoDB` `React` | Built the admin side: the admin API and the admin dashboard (approving, searching and deleting users) |
-| [Google Docs Clone](https://github.com/fouda19/Googledocx) | Real-time collaborative document editor | `Java` `Spring Boot` `WebSockets` `React` | Built the login and sign-up flow |
+| [Google Docs Clone](https://github.com/fouda19/Googledocx) | Real-time collaborative editor: several people edit one document at once, synced over WebSockets | `Java` `Spring Boot` `WebSockets` `React` | Built the login and sign-up flow |
 | [Ehgezly](https://github.com/youssefsaher26/Ehgezly) | Desktop app for booking sports courts, trainers and tournaments, with admin, manager, trainer and player roles and reports | `C#` `WinForms` `SQL Server` | Built the whole app |
 | [OS Scheduler](https://github.com/mohamed-ayman-28/OSProject) | Process scheduler simulation in C, using IPC and a simulated clock | `C` `Linux` | Wrote the SJF, HPF and Round Robin schedulers |
 | [Pizza Ordering NLP](https://github.com/Malakyasser8/Pizza-Ordering-System-NLP) | Turns natural-language pizza orders into structured orders | `Python` `NLP` | Team member |
@@ -147,8 +151,8 @@ Team-built Reddit replica working against a real backend API.
 
 ### 🏅 Highlights
 
-- 🏆 **Digitopia national competition (MCIT):** reached the round before the final with NileVest (~20 of ~500 teams)
-- ⚽ **More than a Hack 2027 (Barça × Metrica Sports):** scored above 70% in Phase 1
+- 🏆 **Digitopia national competition (MCIT):** reached the round before the final with NileVest (top 25 of ~500 teams)
+- ⚽ **More than a Hack 2027 (Barça × Metrica Sports):** ranked in the top 30% of teams in Phase 1
 - 🧩 **200+ LeetCode problems** solved in C++
 - 🤖 **AI Engineering intern at Advansys:** built the reasoning step of a multi-agent hiring platform (CrewAI, Gemini, Llama)
 
@@ -156,5 +160,7 @@ Team-built Reddit replica working against a real backend API.
   <br/>
   <img src="https://leetcard.jacoblin.cool/mostafamohyy?theme=dark&font=Fira%20Code&border=0&radius=12" alt="LeetCode stats" />
 </div>
+
+<p align="center">🌐 See everything, with 3D project demos, at <a href="https://bigmohyy.github.io"><b>bigmohyy.github.io</b></a></p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00ADD8,50:1c2541,100:0b132b&height=110&section=footer" width="100%" alt="" />

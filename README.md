@@ -5,7 +5,7 @@
 
 
 <a href="https://github.com/bigmohyy">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=900&color=00ADD8&center=true&vCenter=true&width=620&lines=I+build+backends+that+don't+double-book+seats.;Go+%E2%80%A2+PostgreSQL+%E2%80%A2+Redis+%E2%80%A2+Docker;Agentic+AI+with+LangGraph+%26+CrewAI;Computer+Engineering+%40+Cairo+University+'25" alt="Typing intro" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=900&color=00ADD8&center=true&vCenter=true&width=720&lines=Backend+engineer+building+scalable%2C+reliable+systems.;I+build+backends+that+don't+double-book+seats.;Backends+that+stay+correct+under+heavy+traffic.;I+build+AI+agents+that+plug+into+real+backends.;Agentic+AI+with+LangChain%2C+CrewAI+%26+MCP;Computer+Engineering+%40+Cairo+University+'25" alt="Typing intro" />
 </a>
 
 <br/>

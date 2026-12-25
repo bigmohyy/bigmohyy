@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b132b,50:1c2541,100:00ADD8&height=190&section=header&text=Mostafa%20Mohie%20Aldein&fontSize=44&fontColor=ffffff&fontAlignY=36&desc=Backend%20%26%20AI%20Engineer&descSize=18&descAlignY=58&animation=fadeIn" width="100%" alt="Mostafa Mohie Aldein" />
+
 
 <a href="https://github.com/bigmohyy">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=900&color=00ADD8&center=true&vCenter=true&width=620&lines=I+build+backends+that+don't+double-book+seats.;Go+%E2%80%A2+PostgreSQL+%E2%80%A2+Redis+%E2%80%A2+Docker;Agentic+AI+with+LangGraph+%26+CrewAI;Computer+Engineering+%40+Cairo+University+'25" alt="Typing intro" />

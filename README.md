@@ -10,7 +10,7 @@
 
 <br/>
 
-<a href="https://linkedin.com/in/mostafa-mohie-aldein"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://www.linkedin.com/in/mostafamohyy"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="mailto:mostafamohiealdein@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 <a href="https://leetcode.com/u/mostafamohyy"><img src="https://img.shields.io/badge/LeetCode-210%2B_solved-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
 
@@ -46,7 +46,7 @@ A Ticketmaster-style system with an API server and a background worker. It uses
 row locking and seat holds that expire, so two users can never book the same seat.
 It also has argon2id auth, rate limiting, and falls back to PostgreSQL when Redis is down.
 
-<sub>👤 Solo project &nbsp;·&nbsp; 🧪 930+ tests &nbsp;·&nbsp; 🛠️ in progress</sub>
+<sub>👤 Solo project &nbsp;·&nbsp; 🧪 930+ tests &nbsp;·&nbsp;</sub>
 
 </td>
 <td width="50%" valign="top">

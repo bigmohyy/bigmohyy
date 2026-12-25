@@ -2,8 +2,6 @@
 
 <div align="center">
 
-<img src="banner.svg" width="100%" alt="Mostafa Mohie Aldein, Backend &amp; AI Engineer" />
-
 <a href="https://github.com/bigmohyy">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=900&color=00ADD8&center=true&vCenter=true&width=720&lines=Backend+engineer+building+scalable%2C+reliable+systems.;I+build+backends+that+don't+double-book+seats.;Backends+that+stay+correct+under+heavy+traffic.;I+build+AI+agents+that+plug+into+real+backends.;Agentic+AI+with+LangChain%2C+CrewAI+%26+MCP;Computer+Engineering+%40+Cairo+University+'25" alt="Typing intro" />
 </a>

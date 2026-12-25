@@ -26,7 +26,7 @@
   "role": "Backend & AI Engineer",
   "location": "Giza, Egypt",
   "education": "B.Eng. Computer Engineering, Cairo University (2025)",
-  "background": ["AI engineering intern","Software engineering intern" "Technology consultant"],
+  "background": ["AI engineering intern","Software engineering intern", "Technology consultant"],
   "open_to": "software and AI engineering roles"
 }
 ```
@@ -46,7 +46,7 @@ A Ticketmaster-style system with an API server and a background worker. It uses
 row locking and seat holds that expire, so two users can never book the same seat.
 It also has argon2id auth, rate limiting, and falls back to PostgreSQL when Redis is down.
 
-<sub>👤 Solo project &nbsp;·&nbsp; 🧪 930+ tests &nbsp;·&nbsp;</sub>
+<sub>👤 Solo project &nbsp;·&nbsp; 🧪 930+ tests &nbsp;</sub>
 
 </td>
 <td width="50%" valign="top">
@@ -149,7 +149,7 @@ Team-built Reddit replica working against a real backend API.
 
 - 🏆 **Digitopia national competition (MCIT):** reached the round before the final with NileVest (~20 of ~500 teams)
 - ⚽ **More than a Hack 2027 (Barça × Metrica Sports):** scored above 70% in Phase 1
-- 🧩 **210+ LeetCode problems** solved in C++
+- 🧩 **200+ LeetCode problems** solved in C++
 - 🤖 **AI Engineering intern at Advansys:** built the reasoning step of a multi-agent hiring platform (CrewAI, Gemini, Llama)
 
 <div align="center">
